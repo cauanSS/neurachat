@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  background: #0a0c14;
+  color: #e8eaf6;
+  font-family: 'Sora', sans-serif;
+}
+/* Scrollbar customizada */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #10131f; }
+::-webkit-scrollbar-thumb { background: #3352d9; border-radius: 3px; }
